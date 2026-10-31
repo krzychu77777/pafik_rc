@@ -15,3 +15,7 @@ The general initial assumption is to allow the vehicle to work in two separate m
 *05.10.2026* - initial sketch of arbitrage algorithm in ground station steering 
 *06.10.2026* - first unit tests
 *08.10.2026* - separating logical & physical layer; creating a logging system
+*19.10.2026* - initial sketch of onboard controller code
+*21.10.2026* - working setup-pinging & logging
+*27.10.2026* - initial test of remote logging on lcd via shift register
+
